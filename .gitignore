@@ -1,0 +1,30 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+-e 
+*-debug.log
+firestore-debug.log
+firebase-debug.log
+
+# Local Firebase configuration must not be committed.
+google-services.json
+**/google-services.json
+
+# Android signing credentials must remain outside version control.
+*.jks
+*.keystore

@@ -1,0 +1,6 @@
+{
+  "name": "LTC Student Access",
+  "description": "Lira Town College (LTC) Student QR Identity & Access Management System. Secure offline-first gate verification, student ID cards with centered LTC monogram QR codes, bursar fee clearance, and administrative controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
